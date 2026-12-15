@@ -7,7 +7,7 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![python](https://img.shields.io/badge/python-3.13%20tested-blue)
 
-**Work in progress.** This is a research project at an early stage. So far there is a literature/novelty check, a formalisation of the inverse problem, and a synthetic identifiability study. There is **no TIDE neural model yet and no real-data result yet**. The checklist below says exactly what is done and what is not.
+**Work in progress.** This is a research project at an early stage. So far there is a literature/novelty check, a formalisation of the inverse problem, and a synthetic identifiability study. TIDE neural model and real-data result are to be uploaded soon. The checklist below says exactly what is done and what is not.
 
 ---
 
