@@ -1,0 +1,1 @@
+J=4 noise=0.05 lam=0.1 starts=4: angle [5.9, 15.5] deg, barrier AUROC [0.8, 0.749], kappa rel err [0.021, 0.052]
