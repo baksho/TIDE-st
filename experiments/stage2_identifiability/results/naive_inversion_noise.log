@@ -1,0 +1,15 @@
+lattice 20x20: n=400 nodes, E=1482 edges, barrier edges=40
+
+[A] noise-free identifiability: dim null(M) (1 = identifiable up to scale gauge)
+  J   rows   cols  null_dim  sigma_2/sigma_max  resid(true)
+
+[B] recovery with noise on w (gauge fixed gamma_1=1, theta>=0)
+  J  noise  c relL2  kappa med rel  barrier AUROC  angle err deg
+  4  0.000    0.000          0.000          1.000            0.2
+  4  0.001    0.358          0.001          0.909            2.6
+  4  0.010    0.673          0.130          0.851           11.5
+  4  0.050    0.891          0.683          0.783           26.2
+  8  0.000    0.000          0.000          1.000            0.2
+  8  0.001    0.283          0.006          0.956            1.4
+  8  0.010    0.648          0.286          0.900            7.4
+  8  0.050    0.945          0.862          0.838           32.1
