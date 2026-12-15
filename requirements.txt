@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pytest>=8.0
+# Stage 4 (full model), not needed yet:
+# torch
+# scanpy
+# anndata
